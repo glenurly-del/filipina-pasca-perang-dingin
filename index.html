@@ -1,0 +1,975 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2022.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; color: #000000; -webkit-text-stroke: #000000}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; color: #000000; -webkit-text-stroke: #000000; min-height: 14.0px}
+    span.s1 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">```html</span></p>
+<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
+<p class="p1"><span class="s1">&lt;html lang="id" class="scroll-smooth"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;head&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;title&gt;Filipina Pasca-Perang Dingin (1991–2026) | Jurnal Kajian Sejarah &amp; Geopolitik&lt;/title&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- Tailwind CSS --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- Chart.js untuk visualisasi data --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;script src="https://cdn.jsdelivr.net/npm/chart.js"&gt;&lt;/script&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- Lucide Icons --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;script src="https://unpkg.com/lucide@latest"&gt;&lt;/script&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- Google Fonts: Lora (Editorial Serif) &amp; Plus Jakarta Sans (Clean Humanist Sans) --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;script&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>tailwind.config = {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>theme: {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>extend: {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>fontFamily: {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>sans: ['"Plus Jakarta Sans"', 'sans-serif'],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>serif: ['"Lora"', 'serif'],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>colors: {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>cream: '#FAF8F5',</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>alabaster: '#F3EFEA',</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>ivory: '#FDFBF7',</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>sandBorder: '#E5DFD6',</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>ink: '#262522',</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>mutedInk: '#57534E',</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>// Palet Pastel &amp; Teks Kontras Tinggi</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>pastelSage: '#DCEAE2',</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>inkSage: '#1E4633',</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>pastelSky: '#DCE8F5',</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>inkSky: '#1B3B5C',</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>pastelTerra: '#F8E2DA',</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>inkTerra: '#6E2C1E',</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>pastelButter: '#F7EED3',</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>inkButter: '#5C4310',</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>pastelLavender: '#E9E2F5',</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>inkLavender: '#3B285C',</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;style&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>body {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: #FAF8F5;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #262522;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.page-section {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>animation: fadeSoft 0.3s ease-out forwards;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.page-section.active {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: block;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>@keyframes fadeSoft {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>from { opacity: 0; transform: translateY(6px); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>to { opacity: 1; transform: translateY(0); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.no-scrollbar::-webkit-scrollbar {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.no-scrollbar {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>-ms-overflow-style: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>scrollbar-width: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.soft-card {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: #FFFFFF;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: 1px solid #E5DFD6;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-shadow: 0 2px 10px rgba(38, 37, 34, 0.03);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.editorial-header {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: rgba(250, 248, 245, 0.94);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>backdrop-filter: blur(8px);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p1"><span class="s1">&lt;body class="font-sans antialiased selection:bg-pastelButter selection:text-ink flex flex-col min-h-screen"&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- Sub-Header Jurnal Akademik --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="bg-alabaster text-mutedInk text-xs py-2 px-4 border-b border-sandBorder"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="flex items-center gap-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;span class="inline-block w-2 h-2 rounded-full bg-inkSage"&gt;&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;span class="font-semibold tracking-wide uppercase text-ink"&gt;Kajian Sejarah &amp; Hubungan Internasional Asia Tenggara&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="hidden sm:block font-medium"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>Periode Kajian: &lt;span class="text-ink font-semibold"&gt;1991 (Penutupan Pangkalan AS) — 2026 (Era Indo-Pasifik)&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- Navigasi Utama Atas (Top Navbar Editorial) --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;header class="sticky top-0 z-40 editorial-header border-b border-sandBorder"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="flex justify-between items-center h-16 md:h-20"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;!-- Identitas Jurnal / Portal --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="flex items-center gap-3.5 cursor-pointer shrink-0" onclick="navigateTo('beranda')"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="w-10 h-10 rounded-xl bg-pastelSky border border-inkSky/20 flex items-center justify-center text-inkSky"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;i data-lucide="book-open" class="w-5 h-5"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;h1 class="font-serif font-bold text-base sm:text-lg text-ink leading-tight"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>Filipina Pasca-Perang Dingin</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/h1&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p class="text-xs text-mutedInk hidden sm:block"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>Kedaulatan, Ekonomi &amp; Geopolitik (1991–2026)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;!-- Navigasi Desktop --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;nav class="hidden lg:flex items-center space-x-1.5" aria-label="Navigasi Utama"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;button onclick="navigateTo('beranda')" id="nav-beranda" class="nav-btn active px-3.5 py-2 rounded-xl text-xs xl:text-sm font-semibold transition-all flex items-center gap-1.5 bg-pastelSky text-inkSky border border-inkSky/20"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;i data-lucide="compass" class="w-4 h-4"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Beranda &amp; Lini Masa&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;button onclick="navigateTo('analisis')" id="nav-analisis" class="nav-btn px-3.5 py-2 rounded-xl text-xs xl:text-sm font-semibold text-mutedInk hover:text-ink hover:bg-alabaster transition-all flex items-center gap-1.5 border border-transparent"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;i data-lucide="layers" class="w-4 h-4"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Analisis Dampak&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;button onclick="navigateTo('kasus')" id="nav-kasus" class="nav-btn px-3.5 py-2 rounded-xl text-xs xl:text-sm font-semibold text-mutedInk hover:text-ink hover:bg-alabaster transition-all flex items-center gap-1.5 border border-transparent"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;i data-lucide="folder-open" class="w-4 h-4"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Studi Kasus&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;button onclick="navigateTo('banksoal')" id="nav-banksoal" class="nav-btn px-3.5 py-2 rounded-xl text-xs xl:text-sm font-semibold text-mutedInk hover:text-ink hover:bg-alabaster transition-all flex items-center gap-1.5 border border-transparent"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;i data-lucide="help-circle" class="w-4 h-4"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Bank Soal &amp; Pembahasan&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;button onclick="navigateTo('dokumentasi')" id="nav-dokumentasi" class="nav-btn px-3.5 py-2 rounded-xl text-xs xl:text-sm font-semibold text-mutedInk hover:text-ink hover:bg-alabaster transition-all flex items-center gap-1.5 border border-transparent"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;i data-lucide="archive" class="w-4 h-4"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Arsip &amp; Kuis&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/nav&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;!-- Tombol Menu Mobile --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="lg:hidden"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="p-2.5 rounded-xl text-ink bg-white hover:bg-alabaster border border-sandBorder focus:outline-none" aria-label="Buka Menu"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;i data-lucide="menu" class="w-5 h-5"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- Dropdown Navigasi Mobile --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div id="mobile-menu" class="hidden lg:hidden bg-ivory border-t border-sandBorder px-4 pt-2 pb-4 space-y-1.5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;button onclick="navigateTo('beranda'); toggleMobileMenu()" id="m-nav-beranda" class="m-nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold bg-pastelSky text-inkSky flex items-center gap-3"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;i data-lucide="compass" class="w-4 h-4"&gt;&lt;/i&gt; Beranda &amp; Lini Masa</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;button onclick="navigateTo('analisis'); toggleMobileMenu()" id="m-nav-analisis" class="m-nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-mutedInk hover:bg-alabaster flex items-center gap-3"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;i data-lucide="layers" class="w-4 h-4"&gt;&lt;/i&gt; Analisis Dampak</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;button onclick="navigateTo('kasus'); toggleMobileMenu()" id="m-nav-kasus" class="m-nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-mutedInk hover:bg-alabaster flex items-center gap-3"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;i data-lucide="folder-open" class="w-4 h-4"&gt;&lt;/i&gt; Contoh &amp; Studi Kasus</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;button onclick="navigateTo('banksoal'); toggleMobileMenu()" id="m-nav-banksoal" class="m-nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-mutedInk hover:bg-alabaster flex items-center gap-3"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;i data-lucide="help-circle" class="w-4 h-4"&gt;&lt;/i&gt; Bank Soal &amp; Pembahasan</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;button onclick="navigateTo('dokumentasi'); toggleMobileMenu()" id="m-nav-dokumentasi" class="m-nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-mutedInk hover:bg-alabaster flex items-center gap-3"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;i data-lucide="archive" class="w-4 h-4"&gt;&lt;/i&gt; Arsip &amp; Kuis Evaluasi</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- KONTEN UTAMA --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10"&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- ===================================================================== --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- HALAMAN 1: BERANDA &amp; LINI MASA SEJARAH (1986–2026)<span class="Apple-converted-space">                    </span>--&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- ===================================================================== --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;section id="page-beranda" class="page-section active space-y-10"&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;!-- Hero Editorial Bergaya Majalah Sejarah --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="bg-ivory rounded-3xl border border-sandBorder p-6 sm:p-10 lg:p-12 shadow-sm"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="lg:col-span-8 space-y-5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-pastelButter text-inkButter text-xs font-bold tracking-wide uppercase"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span&gt;Monograf Sejarah Kontemporer • 1991–2026&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;h2 class="font-serif text-2xl sm:text-4xl lg:text-[42px] font-bold leading-[1.2] text-ink"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>Dari Benteng Perang Dingin AS Menuju Poros Indo-Pasifik Modern</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p class="text-mutedInk text-sm sm:text-base lg:text-lg leading-relaxed"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>Selama lebih dari empat dekade Perang Dingin, Filipina merupakan jangkar strategis utama Amerika Serikat di Asia melalui Pangkalan Angkatan Laut &lt;strong class="text-ink"&gt;Subic Bay&lt;/strong&gt; dan Pangkalan Udara &lt;strong class="text-ink"&gt;Clark&lt;/strong&gt;—sekaligus menopang rezim otoriter Ferdinand Marcos demi membendung komunisme. Runtuhnya Uni Soviet pada &lt;strong class="text-ink"&gt;1991&lt;/strong&gt; menjadi titik balik bersejarah: Senat Filipina menolak perpanjangan pangkalan militer AS, memaksa Manila menata ulang pertahanan, demokrasi, dan struktur ekonominya hingga dinamika Laut Filipina Barat hari ini (2026).</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="pt-2 flex flex-wrap gap-3"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;button onclick="navigateTo('analisis')" class="px-5 py-3 rounded-xl bg-pastelSky hover:bg-[#cfe0f2] text-inkSky border border-inkSky/25 font-bold text-sm transition-all flex items-center gap-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;span&gt;Telusuri Analisis Dampak&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;i data-lucide="arrow-right" class="w-4 h-4"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;button onclick="navigateTo('banksoal')" class="px-5 py-3 rounded-xl bg-pastelSage hover:bg-[#cee2d7] text-inkSage border border-inkSage/25 font-bold text-sm transition-all flex items-center gap-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;i data-lucide="help-circle" class="w-4 h-4"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;span&gt;Bank Soal &amp; Pembahasan&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;button onclick="navigateTo('dokumentasi')" class="px-5 py-3 rounded-xl bg-white hover:bg-alabaster text-ink border border-sandBorder font-semibold text-sm transition-all flex items-center gap-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;i data-lucide="file-text" class="w-4 h-4 text-mutedInk"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;span&gt;Arsip Traktat&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;!-- Kolom Perbandingan Paradigma (Editorial Box) --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="lg:col-span-4 bg-white rounded-2xl p-5 sm:p-6 border border-sandBorder space-y-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="flex items-center justify-between border-b border-sandBorder pb-3"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span class="font-serif font-bold text-sm text-ink"&gt;Pergeseran Paradigma&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span class="text-xs font-semibold text-mutedInk"&gt;1947 vs 2026&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="space-y-3 text-xs sm:text-sm"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="p-3.5 rounded-xl bg-pastelTerra/60 border border-inkTerra/15"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div class="font-bold text-inkTerra mb-1"&gt;Era Perang Dingin (1947–1991)&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p class="text-ink leading-relaxed"&gt;Keamanan bergantung pada pangkalan permanen AS; bantuan luar negeri ditukar dengan dukungan politik terhadap rezim antikomunis.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="p-3.5 rounded-xl bg-pastelSage/65 border border-inkSage/15"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div class="font-bold text-inkSage mb-1"&gt;Pasca-Perang Dingin (1991–2026)&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p class="text-ink leading-relaxed"&gt;Kedaulatan tanpa pangkalan asing permanen, ekonomi berbasis jasa BPO &amp; remitansi OFW, serta kemitraan rotasi VFA/EDCA menghadapi ekspansi maritim.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;!-- 4 Kartu Fakta Utama Berlatar Pastel Berbeda --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="space-y-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="flex flex-wrap items-baseline justify-between gap-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;h3 class="font-serif text-xl sm:text-2xl font-bold text-ink"&gt;Empat Pilar Transformasi Filipina&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;span class="text-xs text-mutedInk font-medium"&gt;Ringkasan Indikator Historis &amp; Kontemporer&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;!-- Kartu 1: Terracotta Pastel --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-pastelTerra/60 p-5 rounded-2xl border border-inkTerra/15 flex flex-col justify-between space-y-3"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="flex items-center justify-between"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span class="px-2.5 py-1 rounded-lg bg-white/80 text-inkTerra text-xs font-bold"&gt;16 Sept 1991&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;i data-lucide="shield-off" class="w-4 h-4 text-inkTerra"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="font-serif text-2xl font-bold text-inkTerra"&gt;12 vs 11&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="text-sm font-bold text-ink mt-1"&gt;Penutupan Pangkalan AS&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xs text-ink/85 mt-1.5 leading-relaxed"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>Senat Filipina menolak perpanjangan MBA, mengakhiri hampir satu abad pangkalan militer permanen AS di Subic dan Clark.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;!-- Kartu 2: Dusty Sky Blue Pastel --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-pastelSky/70 p-5 rounded-2xl border border-inkSky/15 flex flex-col justify-between space-y-3"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="flex items-center justify-between"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span class="px-2.5 py-1 rounded-lg bg-white/80 text-inkSky text-xs font-bold"&gt;1998 – 2023&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;i data-lucide="refresh-cw" class="w-4 h-4 text-inkSky"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="font-serif text-2xl font-bold text-inkSky"&gt;9 Lokasi EDCA&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="text-sm font-bold text-ink mt-1"&gt;Kerja Sama Rotasi VFA &amp; EDCA&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xs text-ink/85 mt-1.5 leading-relaxed"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>Kembalinya kerja sama militer berbasis rotasi pasukan dan logistik tanpa melanggar larangan pangkalan permanen Konstitusi 1987.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;!-- Kartu 3: Butter / Sand Pastel --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-pastelButter/75 p-5 rounded-2xl border border-inkButter/15 flex flex-col justify-between space-y-3"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="flex items-center justify-between"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span class="px-2.5 py-1 rounded-lg bg-white/80 text-inkButter text-xs font-bold"&gt;2016 – 2026&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;i data-lucide="scale" class="w-4 h-4 text-inkButter"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="font-serif text-2xl font-bold text-inkButter"&gt;UNCLOS 2016&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="text-sm font-bold text-ink mt-1"&gt;Putusan Arbitrase Den Haag&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xs text-ink/85 mt-1.5 leading-relaxed"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>Kemenangan hukum membatalkan klaim Nine-Dash Line Tiongkok serta menjadi perisai diplomasi Filipina di Laut Filipina Barat.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;!-- Kartu 4: Sage Green Pastel --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-pastelSage/70 p-5 rounded-2xl border border-inkSage/15 flex flex-col justify-between space-y-3"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="flex items-center justify-between"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span class="px-2.5 py-1 rounded-lg bg-white/80 text-inkSage text-xs font-bold"&gt;1995 – 2026&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;i data-lucide="trending-up" class="w-4 h-4 text-inkSage"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="font-serif text-2xl font-bold text-inkSage"&gt;~$77 Miliar&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="text-sm font-bold text-ink mt-1"&gt;Ekonomi BPO &amp; Remitansi OFW&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xs text-ink/85 mt-1.5 leading-relaxed"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>Gabungan remitansi pekerja migran dan ekspor jasa IT-BPO menggantikan sewa pangkalan sebagai penopang utama devisa negara.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;!-- Lini Masa Interaktif (1986 - 2026) --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="soft-card rounded-3xl p-6 sm:p-8"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;span class="text-xs font-bold uppercase tracking-wider text-inkSky"&gt;Kronologi Sejarah Interaktif&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;h3 class="font-serif text-2xl font-bold text-ink mt-1"&gt;Garis Waktu Peristiwa Kunci (1986–2026)&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p class="text-sm text-mutedInk mt-1"&gt;Pilih salah satu tahun di bawah untuk meninjau konteks pasca-Perang Dingin dan dampaknya terhadap Filipina.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="flex items-center gap-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;button onclick="stepTimeline(-1)" class="p-2.5 rounded-xl border border-sandBorder bg-cream hover:bg-alabaster text-ink transition-all" title="Tahun Sebelumnya"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;i data-lucide="chevron-left" class="w-4 h-4"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;button onclick="stepTimeline(1)" class="p-2.5 rounded-xl border border-sandBorder bg-cream hover:bg-alabaster text-ink transition-all" title="Tahun Berikutnya"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;i data-lucide="chevron-right" class="w-4 h-4"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;!-- Baris Tombol Tahun Horizontal --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div id="timeline-buttons" class="flex overflow-x-auto no-scrollbar gap-2.5 pb-4 border-b border-sandBorder"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;!-- Dirender JS --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;!-- Detail Peristiwa Timeline --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div id="timeline-detail" class="mt-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;!-- Dirender JS --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- ===================================================================== --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- HALAMAN 2: ANALISIS DAMPAK MENDALAM (3 SUB-TAB + GRAFIK PASTEL)<span class="Apple-converted-space">        </span>--&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- ===================================================================== --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;section id="page-analisis" class="page-section space-y-8"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="soft-card rounded-3xl p-6 sm:p-8"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;span class="text-xs font-bold uppercase tracking-wider text-inkSage"&gt;Telaah Multidimensi&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;h2 class="font-serif text-2xl sm:text-3xl font-bold text-ink mt-1"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>Analisis Dampak Pasca-Perang Dingin</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;p class="text-mutedInk text-sm sm:text-base mt-2 max-w-3xl leading-relaxed"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>Berakhirnya rivalitas ideologis AS–Uni Soviet membawa penyesuaian mendalam bagi Filipina: dari kekosongan pertahanan laut, restrukturisasi ekonomi berbasis jasa global, hingga konsolidasi demokrasi dan melemahnya gerakan pemberontakan komunis domestik.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;!-- Sub-Tab Kategori --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="flex flex-wrap gap-2.5 mt-6 pt-6 border-t border-sandBorder"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;button onclick="switchAnalisisTab('geopolitik')" id="tab-btn-geopolitik" class="analisis-tab-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-pastelSky text-inkSky border border-inkSky/25 flex items-center gap-2 transition-all"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;i data-lucide="shield" class="w-4 h-4"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Geopolitik, Keamanan &amp; Kebijakan Luar Negeri&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;button onclick="switchAnalisisTab('ekonomi')" id="tab-btn-ekonomi" class="analisis-tab-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-cream text-mutedInk border border-sandBorder hover:text-ink flex items-center gap-2 transition-all"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;i data-lucide="bar-chart-2" class="w-4 h-4"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Ekonomi, Perdagangan &amp; Transformasi Struktural&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;button onclick="switchAnalisisTab('politik')" id="tab-btn-politik" class="analisis-tab-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-cream text-mutedInk border border-sandBorder hover:text-ink flex items-center gap-2 transition-all"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;i data-lucide="users" class="w-4 h-4"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Politik Domestik, Demokrasi &amp; Sosial-Budaya&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;!-- Sub-Tab A: Geopolitik, Keamanan &amp; Kebijakan Luar Negeri --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div id="analisis-content-geopolitik" class="analisis-panel space-y-6"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="grid grid-cols-1 lg:grid-cols-12 gap-6"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="lg:col-span-7 soft-card rounded-3xl p-6 sm:p-8 space-y-5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="inline-block px-3 py-1 rounded-full bg-pastelSky text-inkSky text-xs font-bold"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>Dimensi Geopolitik &amp; Pertahanan</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;h3 class="font-serif text-xl sm:text-2xl font-bold text-ink leading-snug"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>Dari Kekosongan Kekuatan 1991 Menuju Jaringan Minilateral Indo-Pasifik (2026)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p class="text-mutedInk text-sm sm:text-base leading-relaxed"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>Setelah letusan Gunung Pinatubo (Juni 1991) merusak Pangkalan Udara Clark dan Senat Filipina menolak perpanjangan sewa Subic Bay (September 1991), bantuan militer AS menyusut drastis dari sekitar &lt;strong class="text-ink"&gt;$200 juta/tahun&lt;/strong&gt; menjadi di bawah &lt;strong class="text-ink"&gt;$20 juta&lt;/strong&gt;. Angkatan Bersenjata Filipina (AFP) mengalihkan fokus hampir sepenuhnya ke operasi kontra-pemberontakan internal.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="p-4 sm:p-5 rounded-2xl bg-pastelButter/60 border border-inkButter/20 space-y-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h4 class="font-bold text-sm text-inkButter"&gt;Titik Balik Ekspansi Maritim (1995 &amp; 2012)&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xs sm:text-sm text-ink leading-relaxed"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>Kekosongan deterensi di Laut China Selatan dimanfaatkan Tiongkok untuk menduduki &lt;strong&gt;Mischief Reef (1995)&lt;/strong&gt; dan merebut kendali efektif atas &lt;strong&gt;Scarborough Shoal (2012)&lt;/strong&gt;. Kejadian ini memaksa Filipina menggeser doktrin pertahanannya dari keamanan internal menuju pertahanan maritim eksternal (&lt;em&gt;Comprehensive Archipelagic Defense Concept&lt;/em&gt;).</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;ul class="space-y-3 text-sm text-ink"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;span class="px-2 py-0.5 rounded bg-pastelSky text-inkSky font-bold text-xs mt-0.5"&gt;1998&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div&gt;&lt;strong&gt;Visiting Forces Agreement (VFA):&lt;/strong&gt; Menghidupkan kembali latihan gabungan &lt;em&gt;Balikatan&lt;/em&gt; tanpa membangun pangkalan permanen asing.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;span class="px-2 py-0.5 rounded bg-pastelSky text-inkSky font-bold text-xs mt-0.5"&gt;2014/23&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div&gt;&lt;strong&gt;EDCA (9 Lokasi Strategis):&lt;/strong&gt; Memberikan akses rotasi bagi logistik dan personel AS di pangkalan milik Filipina, termasuk di Cagayan (dekat Selat Luzon) dan Palawan.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-start gap-3"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;span class="px-2 py-0.5 rounded bg-pastelSky text-inkSky font-bold text-xs mt-0.5"&gt;2024–26&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div&gt;&lt;strong&gt;Minilateralisme "Squad" (AS–Jepang–Australia–Filipina):&lt;/strong&gt; Diperkuat melalui penandatanganan &lt;em&gt;Reciprocal Access Agreement (RAA)&lt;/em&gt; dengan Jepang pada 2024 serta patroli maritim gabungan rutin.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;!-- Grafik Batang Pastel: Fokus Pertahanan &amp; Investasi Kawasan --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="lg:col-span-5 soft-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between space-y-5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span class="text-xs font-bold uppercase tracking-wider text-inkSky"&gt;Visualisasi Data (1990–2026)&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h4 class="font-serif text-lg font-bold text-ink mt-1"&gt;Alokasi Bantuan Pertahanan AS &amp; Investasi Konversi Kawasan&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xs text-mutedInk mt-1"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>Perbandingan pembiayaan militer AS (Juta USD) dan realisasi investasi kumulatif di bekas pangkalan Subic–Clark.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="relative h-64 w-full"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;canvas id="defenseChart"&gt;&lt;/canvas&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="p-4 rounded-2xl bg-cream border border-sandBorder text-xs text-mutedInk leading-relaxed"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;strong class="text-ink"&gt;Catatan:&lt;/strong&gt; Setelah anjlok pada pertengahan 1990-an, pembiayaan keamanan AS melonjak kembali hingga $500 juta pada 2024–2026 untuk mendukung modernisasi pertahanan eksternal Filipina.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;!-- Sub-Tab B: Ekonomi, Perdagangan &amp; Transformasi Struktural --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div id="analisis-content-ekonomi" class="analisis-panel hidden space-y-6"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="grid grid-cols-1 lg:grid-cols-12 gap-6"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="lg:col-span-7 soft-card rounded-3xl p-6 sm:p-8 space-y-5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="inline-block px-3 py-1 rounded-full bg-pastelSage text-inkSage text-xs font-bold"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>Dimensi Ekonomi &amp; Pembangunan</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;h3 class="font-serif text-xl sm:text-2xl font-bold text-ink leading-snug"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>Konversi Pangkalan Militer, Liberalisasi &amp; Kebangkitan Jasa BPO–OFW</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p class="text-mutedInk text-sm sm:text-base leading-relaxed"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>Berakhirnya Perang Dingin menghilangkan pendapatan sewa pangkalan AS yang sebelumnya menyumbang 3%–5% PDB Filipina. Di bawah Presiden &lt;strong class="text-ink"&gt;Fidel V. Ramos&lt;/strong&gt; (1992–1998), pemerintah meluncurkan reformasi liberalisasi ekonomi dan mengonversi bekas pangkalan militer Subic Bay (SBMA) serta Clark menjadi Kawasan Ekonomi Khusus bebas bea.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="grid grid-cols-1 sm:grid-cols-2 gap-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="p-4 rounded-2xl bg-pastelSage/55 border border-inkSage/15"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div class="font-bold text-sm text-inkSage mb-1"&gt;Tulang Punggung IT-BPO&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p class="text-xs sm:text-sm text-ink leading-relaxed"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                    </span>Keunggulan kemahiran bahasa Inggris menjadikan Filipina pusat alih daya proses bisnis (&lt;em&gt;BPO/IT-BPM&lt;/em&gt;) global dengan pendapatan menembus &lt;strong&gt;$38 miliar/tahun&lt;/strong&gt; pada 2025–2026.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="p-4 rounded-2xl bg-pastelButter/60 border border-inkButter/15"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div class="font-bold text-sm text-inkButter mb-1"&gt;Remitansi Pekerja Migran (OFW)&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p class="text-xs sm:text-sm text-ink leading-relaxed"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                    </span>Lebih dari 10 juta diaspora dan pekerja migran (OFW) mengirimkan remitansi tunai senilai lebih dari &lt;strong&gt;$38 miliar/tahun&lt;/strong&gt; yang menjaga stabilitas konsumsi rumah tangga.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="p-4 rounded-2xl bg-pastelTerra/50 border border-inkTerra/15 text-xs sm:text-sm text-ink leading-relaxed"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;strong class="text-inkTerra"&gt;Tantangan Struktural:&lt;/strong&gt; Pertumbuhan yang bertumpu pada konsumsi jasa dan remitansi menyisakan ketergantungan pada impor pangan/energi, biaya logistik kepulauan yang mahal, serta kesenjangan infrastruktur antara Metro Manila dan wilayah luar Luzon.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;!-- Grafik Garis Pastel: Pertumbuhan OFW &amp; BPO (1995–2026) --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="lg:col-span-5 soft-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between space-y-5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span class="text-xs font-bold uppercase tracking-wider text-inkSage"&gt;Visualisasi Data (1995–2026)&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h4 class="font-serif text-lg font-bold text-ink mt-1"&gt;Pertumbuhan Remitansi OFW &amp; Pendapatan BPO (Miliar USD)&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xs text-mutedInk mt-1"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>Evolusi dua sumber utama pemasukan devisa Filipina pasca-berakhirnya bantuan sewa pangkalan Perang Dingin.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="relative h-64 w-full"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;canvas id="economyChart"&gt;&lt;/canvas&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="p-4 rounded-2xl bg-cream border border-sandBorder text-xs text-mutedInk leading-relaxed"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;strong class="text-ink"&gt;Wawasan Makro:&lt;/strong&gt; Kombinasi arus masuk devisa OFW dan BPO menyumbang sekitar 16% terhadap total PDB nominal Filipina pada dekade 2020-an.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;!-- Sub-Tab C: Politik Domestik, Demokrasi &amp; Sosial-Budaya --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div id="analisis-content-politik" class="analisis-panel hidden space-y-6"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="soft-card rounded-3xl p-6 sm:p-8 space-y-6"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="space-y-2 max-w-3xl"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="inline-block px-3 py-1 rounded-full bg-pastelTerra text-inkTerra text-xs font-bold"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>Dimensi Politik Domestik &amp; Sosial</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;h3 class="font-serif text-xl sm:text-2xl font-bold text-ink"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>Konsolidasi Demokrasi, Meredupnya Pemberontakan Komunis &amp; Perdamaian Mindanao</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p class="text-sm sm:text-base text-mutedInk leading-relaxed"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>Berakhirnya Perang Dingin mencabut alasan geopolitik Washington untuk menoleransi rezim otoriter di Manila, sekaligus melemahkan daya tarik ideologis gerakan pemberontakan bersenjata di dalam negeri.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="grid grid-cols-1 md:grid-cols-2 gap-5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="p-5 rounded-2xl bg-pastelSky/50 border border-inkSky/15 space-y-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h4 class="font-serif font-bold text-base text-inkSky"&gt;1. Konsolidasi Demokrasi Pasca-People Power 1986&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xs sm:text-sm text-ink leading-relaxed"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>Tanpa tekanan rivalitas blok Perang Dingin, institusi demokrasi elektoral berdasarkan Konstitusi 1987 berkembang bebas dengan pers yang vokal dan masyarakat sipil aktif. Namun, desentralisasi melalui &lt;em&gt;Local Government Code 1991&lt;/em&gt; tanpa UU anti-dinasti justru memperkuat dominasi klan politik lokal dan memicu gelombang populisme modern.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="p-5 rounded-2xl bg-pastelTerra/55 border border-inkTerra/15 space-y-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h4 class="font-serif font-bold text-base text-inkTerra"&gt;2. Melemahnya Pemberontakan Komunis CPP–NPA&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xs sm:text-sm text-ink leading-relaxed"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>Runtuhnya Uni Soviet pada 1991 memicu perpecahan internal hebat di tubuh Partai Komunis Filipina (CPP–NPA–NDF) antara faksi ortodoks (&lt;em&gt;Reaffirmists&lt;/em&gt;) dan faksi pembaru (&lt;em&gt;Rejectionists&lt;/em&gt;). Kehilangan legitimasi ideologis global membuat kekuatan bersenjata NPA menyusut dari puncak ~25.000 gerilyawan pada akhir 1980-an menjadi kurang dari 1.500 personel pada 2024–2026.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="p-5 rounded-2xl bg-pastelSage/55 border border-inkSage/15 space-y-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h4 class="font-serif font-bold text-base text-inkSage"&gt;3. Negosiasi Perdamaian Mindanao &amp; Bangsamoro (BOL 2018)&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xs sm:text-sm text-ink leading-relaxed"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>Berkurangnya ketegangan geopolitik global membuka ruang mediasi internasional (melibatkan Malaysia, Jepang, dan negara-negara OKI) untuk menyelesaikan konflik separatis di Filipina Selatan. Proses ini berpuncak pada pengesahan &lt;em&gt;Bangsamoro Organic Law (BOL)&lt;/em&gt; tahun 2018 dan pembentukan wilayah otonom BARMM.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="p-5 rounded-2xl bg-pastelButter/60 border border-inkButter/15 space-y-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h4 class="font-serif font-bold text-base text-inkButter"&gt;4. Diaspora Global &amp; Budaya Transnasional&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xs sm:text-sm text-ink leading-relaxed"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>Globalisasi pasar tenaga kerja pasca-Perang Dingin melahirkan kelas menengah baru dari keluarga pekerja migran (OFW) dan pekerja kerah putih BPO di Metro Manila, Cebu, dan Davao, yang mengubah pola konsumsi, urbanisasi, serta keterhubungan budaya Filipina dengan dunia.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- ===================================================================== --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- HALAMAN 3: CONTOH &amp; STUDI KASUS EMPIRIS (4 STUDI KASUS) <span class="Apple-converted-space">              </span>--&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- ===================================================================== --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;section id="page-kasus" class="page-section space-y-8"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="soft-card rounded-3xl p-6 sm:p-8"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="flex flex-col md:flex-row md:items-center justify-between gap-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;span class="text-xs font-bold uppercase tracking-wider text-inkTerra"&gt;Bukti Lapangan &amp; Empiris&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;h2 class="font-serif text-2xl sm:text-3xl font-bold text-ink mt-1"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>Contoh &amp; Studi Kasus Empiris (1991–2026)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p class="text-mutedInk text-sm sm:text-base mt-1"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>Empat studi kasus nyata yang memperlihatkan bagaimana dinamika pasca-Perang Dingin membentuk kebijakan dan kehidupan masyarakat Filipina.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;!-- Filter Kategori --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="flex flex-wrap gap-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;button onclick="filterCases('semua', this)" class="case-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-pastelSky text-inkSky border border-inkSky/25"&gt;Semua (4)&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;button onclick="filterCases('geopolitik', this)" class="case-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-cream text-mutedInk border border-sandBorder hover:text-ink"&gt;Geopolitik&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;button onclick="filterCases('ekonomi', this)" class="case-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-cream text-mutedInk border border-sandBorder hover:text-ink"&gt;Ekonomi&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;button onclick="filterCases('sosial-politik', this)" class="case-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-cream text-mutedInk border border-sandBorder hover:text-ink"&gt;Sosial-Politik&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;!-- Grid Kartu Studi Kasus --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div id="cases-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;!-- Dirender JS --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;!-- Modal Detail Studi Kasus (Pastel Ivory &amp; Clean) --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div id="case-modal" class="fixed inset-0 z-50 hidden bg-ink/40 backdrop-blur-xs flex items-center justify-center p-4" onclick="if(event.target === this) closeCaseModal()"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="bg-ivory rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto border border-sandBorder shadow-xl p-6 sm:p-8 relative animate-[fadeSoft_0.2s_ease-out]"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;button onclick="closeCaseModal()" class="absolute top-5 right-5 p-2 rounded-xl bg-white hover:bg-alabaster text-ink border border-sandBorder" aria-label="Tutup Detail"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;i data-lucide="x" class="w-5 h-5"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div id="case-modal-body" class="space-y-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;!-- Konten detail studi kasus --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- ===================================================================== --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- HALAMAN 4: BANK SOAL &amp; PEMBAHASAN MENARIK (9 SOAL ANALITIS &amp; HOTS)<span class="Apple-converted-space">    </span>--&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- ===================================================================== --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;section id="page-banksoal" class="page-section space-y-8"&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;!-- Header Bank Soal &amp; Pelacak Progres Belajar --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="bg-ivory rounded-3xl p-6 sm:p-8 border border-sandBorder"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="lg:col-span-7 space-y-3"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-pastelLavender text-inkLavender text-xs font-bold uppercase tracking-wider"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span&gt;Evaluasi Analitis &amp; Berpikir Kritis (HOTS)&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;h2 class="font-serif text-2xl sm:text-3xl font-bold text-ink leading-tight"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>Bank Soal &amp; Pembahasan Mendalam (Q&amp;A)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p class="text-mutedInk text-sm sm:text-base leading-relaxed"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>Sembilan pertanyaan analitis terkurasi untuk menguji pemahaman kritis Anda mengenai transformasi geopolitik, ekonomi, dan politik Filipina sejak 1991 hingga 2026. Gunakan mode uji diri sebelum membuka bedah pembahasan.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;!-- Kartu Pelacak Progres Mandiri --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="lg:col-span-5 bg-white rounded-2xl p-5 border border-sandBorder space-y-3.5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="flex items-center justify-between"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span class="text-xs font-bold uppercase tracking-wider text-inkSage flex items-center gap-1.5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;i data-lucide="check-circle-2" class="w-4 h-4"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>Progres Pemahaman Mandiri</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span id="qa-progress-text" class="text-sm font-bold text-ink"&gt;0 / 9 Dipahami&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="w-full bg-alabaster rounded-full h-2.5 overflow-hidden border border-sandBorder"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div id="qa-progress-bar" class="bg-inkSage h-2.5 rounded-full transition-all duration-300" style="width: 0%"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="flex flex-wrap gap-2 pt-1"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;button onclick="toggleAllAnswers(true)" class="flex-1 px-3 py-2 rounded-xl bg-pastelSky hover:bg-[#cfe0f2] text-inkSky text-xs font-bold transition-all flex items-center justify-center gap-1.5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;i data-lucide="eye" class="w-3.5 h-3.5"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;span&gt;Buka Semua Pembahasan&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;button onclick="toggleAllAnswers(false)" class="flex-1 px-3 py-2 rounded-xl bg-cream hover:bg-alabaster text-ink border border-sandBorder text-xs font-semibold transition-all flex items-center justify-center gap-1.5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;i data-lucide="eye-off" class="w-3.5 h-3.5"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;span&gt;Mode Uji Diri (Tutup)&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;!-- Bar Pencarian &amp; Filter Bank Soal --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="soft-card rounded-2xl p-4 sm:p-5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="grid grid-cols-1 md:grid-cols-12 gap-3 items-center"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="md:col-span-5 relative"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;i data-lucide="search" class="w-4 h-4 text-mutedInk absolute left-3.5 top-1/2 -translate-y-1/2"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;input type="text" id="qa-search" oninput="renderBankSoal()" placeholder="Cari topik soal (mis. Pinatubo, CPP-NPA, Duterte, BPO)..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-cream border border-sandBorder text-sm text-ink placeholder:text-mutedInk focus:outline-none focus:ring-2 focus:ring-inkSky/40"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="md:col-span-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;select id="qa-category-filter" onchange="renderBankSoal()" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-sandBorder text-sm font-medium text-ink focus:outline-none focus:ring-2 focus:ring-inkSky/40"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;option value="semua"&gt;Semua Kategori Topik&lt;/option&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;option value="Geopolitik &amp; Keamanan"&gt;Geopolitik &amp; Keamanan&lt;/option&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;option value="Hubungan Internasional"&gt;Hubungan Internasional&lt;/option&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;option value="Ekonomi &amp; Pembangunan"&gt;Ekonomi &amp; Pembangunan&lt;/option&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;option value="Politik Domestik"&gt;Politik Domestik&lt;/option&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/select&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="md:col-span-3"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;select id="qa-level-filter" onchange="renderBankSoal()" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-sandBorder text-sm font-medium text-ink focus:outline-none focus:ring-2 focus:ring-inkSky/40"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;option value="semua"&gt;Semua Tingkat Kesulitan&lt;/option&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;option value="Dasar"&gt;Tingkat Dasar&lt;/option&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;option value="Analisis"&gt;Tingkat Analisis&lt;/option&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;option value="HOTS / Studi Kasus"&gt;HOTS / Studi Kasus&lt;/option&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/select&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;!-- Daftar 9 Kartu Pertanyaan &amp; Pembahasan --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div id="banksoal-list" class="space-y-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;!-- Dirender JS --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- ===================================================================== --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- HALAMAN 5: DOKUMENTASI, ARSIP PERJANJIAN &amp; KUIS EVALUASI<span class="Apple-converted-space">              </span>--&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- ===================================================================== --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;section id="page-dokumentasi" class="page-section space-y-8"&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;!-- Header Dokumentasi + Pencarian --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="soft-card rounded-3xl p-6 sm:p-8"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="flex flex-col md:flex-row md:items-center justify-between gap-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;span class="text-xs font-bold uppercase tracking-wider text-inkButter"&gt;Arsip Hukum &amp; Diplomatik&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;h2 class="font-serif text-2xl sm:text-3xl font-bold text-ink mt-1"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>Dokumentasi Perjanjian, Glosarium &amp; Kuis Evaluasi</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p class="text-mutedInk text-sm mt-1"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>Katalog traktat bilateral, putusan arbitrase internasional, glosarium istilah geopolitik, serta kuis evaluasi pilihan ganda.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="relative w-full md:w-80"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;i data-lucide="search" class="w-4 h-4 text-mutedInk absolute left-3.5 top-1/2 -translate-y-1/2"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;input type="text" id="doc-search" oninput="filterDocs()" placeholder="Cari dokumen (mis. MBA, EDCA, 2016, RAA)..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-cream border border-sandBorder text-sm text-ink placeholder:text-mutedInk focus:outline-none focus:ring-2 focus:ring-inkSky/40"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;!-- Katalog Dokumen &amp; Traktat Bersejarah --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="space-y-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;h3 class="font-serif text-xl font-bold text-ink flex items-center gap-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;i data-lucide="file-text" class="w-5 h-5 text-inkSky"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;span&gt;Katalog Dokumen &amp; Traktat Kunci (1947–2024)&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div id="docs-list" class="grid grid-cols-1 md:grid-cols-2 gap-5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;!-- Dirender JS --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;!-- Glosarium Istilah &amp; Referensi Akademik --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="grid grid-cols-1 lg:grid-cols-12 gap-6"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;!-- Glosarium --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="lg:col-span-7 soft-card rounded-3xl p-6 sm:p-7 space-y-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;h3 class="font-serif text-lg font-bold text-ink flex items-center gap-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;i data-lucide="bookmark" class="w-5 h-5 text-inkSage"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Glosarium Istilah Penting&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="divide-y divide-sandBorder text-sm"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="py-2.5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span class="font-bold text-inkSky"&gt;Power Vacuum (Kekosongan Kekuatan):&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-mutedInk text-xs sm:text-sm mt-0.5"&gt;Kondisi melemahnya kehadiran militer suatu kekuatan besar di suatu kawasan (seperti penarikan AS dari Subic Bay 1991–1992) yang memicu negara lain mengisi ruang pengaruh tersebut.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="py-2.5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span class="font-bold text-inkSky"&gt;Archipelago Doctrine (Doktrin Negara Kepulauan):&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-mutedInk text-xs sm:text-sm mt-0.5"&gt;Prinsip hukum laut internasional (diakui UNCLOS 1982) bahwa perairan di antara pulau-pulau Filipina merupakan satu kesatuan kedaulatan teritorial, yang kini mendasari doktrin pertahanan CADC.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="py-2.5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span class="font-bold text-inkSage"&gt;BPO (Business Process Outsourcing):&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-mutedInk text-xs sm:text-sm mt-0.5"&gt;Industri layanan alih daya proses bisnis (layanan pelanggan, TI, keuangan, kesehatan) yang menjadi tulang punggung sektor jasa dan ekspor non-migas Filipina.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="py-2.5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span class="font-bold text-inkSage"&gt;OFW (Overseas Filipino Workers):&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-mutedInk text-xs sm:text-sm mt-0.5"&gt;Pekerja migran Filipina di luar negeri yang remitansi tahunannya menopang cadangan devisa dan konsumsi domestik sejak era 1990-an.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="py-2.5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span class="font-bold text-inkLavender"&gt;Minilateralisme:&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-mutedInk text-xs sm:text-sm mt-0.5"&gt;Format kerja sama keamanan fleksibel antar-sejumlah kecil negara sehaluan (seperti "Squad" AS–Jepang–Australia–Filipina) di luar struktur aliansi kaku era Perang Dingin.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="py-2.5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span class="font-bold text-inkTerra"&gt;Gray-Zone Tactics (Taktik Zona Abu-abu):&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-mutedInk text-xs sm:text-sm mt-0.5"&gt;Tindakan koersif di bawah ambang batas perang terbuka—seperti penggunaan meriam air, laser, dan milisi maritim—untuk mengubah status quo di Laut Filipina Barat.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;!-- Referensi Akademik --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="lg:col-span-5 soft-card rounded-3xl p-6 sm:p-7 space-y-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;h3 class="font-serif text-lg font-bold text-ink flex items-center gap-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;i data-lucide="library" class="w-5 h-5 text-inkButter"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Referensi Akademik &amp; Sumber Primer&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;ul class="space-y-3 text-xs sm:text-sm text-mutedInk"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;li class="p-3.5 rounded-2xl bg-cream border border-sandBorder"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;strong class="text-ink block"&gt;De Castro, Renato Cruz (2016–2025).&lt;/strong&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;em&gt;"The Philippines' Hedging Strategy in the South China Sea"&lt;/em&gt; &amp; kajian keamanan dalam jurnal &lt;em&gt;Asian Security&lt;/em&gt; dan &lt;em&gt;Pacific Affairs&lt;/em&gt;.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;li class="p-3.5 rounded-2xl bg-cream border border-sandBorder"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;strong class="text-ink block"&gt;Permanent Court of Arbitration (PCA, 2016).&lt;/strong&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;em&gt;The South China Sea Arbitration (The Republic of the Philippines v. The People's Republic of China)&lt;/em&gt;, PCA Case No. 2013-19.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;li class="p-3.5 rounded-2xl bg-cream border border-sandBorder"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;strong class="text-ink block"&gt;Bello, Walden (2004).&lt;/strong&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;em&gt;The Anti-Development State: The Political Economy of Permanent Crisis in the Philippines&lt;/em&gt;. University of the Philippines Press.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;li class="p-3.5 rounded-2xl bg-cream border border-sandBorder"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;strong class="text-ink block"&gt;Department of National Defense (DND) Philippines.&lt;/strong&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;em&gt;National Security Policy (NSP) 2023–2028&lt;/em&gt; &amp; Dokumen &lt;em&gt;Comprehensive Archipelagic Defense Concept (CADC)&lt;/em&gt;.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;!-- Kuis Evaluasi 5 Soal Pilihan Ganda (Bernuansa Pastel Ivory &amp; Sage/Sky) --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="bg-ivory rounded-3xl p-6 sm:p-8 border border-sandBorder shadow-xs"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="max-w-3xl mx-auto space-y-6"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="flex flex-wrap items-center justify-between gap-2 border-b border-sandBorder pb-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span class="text-xs font-bold uppercase tracking-wider text-inkSage"&gt;Evaluasi Pemahaman Cepat&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 class="font-serif text-xl sm:text-2xl font-bold text-ink mt-1"&gt;Kuis Pilihan Ganda: Filipina Pasca-Perang Dingin&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;span id="quiz-progress" class="px-3.5 py-1.5 rounded-full bg-pastelButter text-xs font-bold text-inkButter border border-inkButter/20"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>Soal 1 dari 5</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div id="quiz-container" class="space-y-5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;!-- Konten kuis dirender JS --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/main&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- Footer Editorial --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;footer class="bg-alabaster border-t border-sandBorder mt-12 py-8 px-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-mutedInk"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="flex items-center gap-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;span class="w-2 h-2 rounded-full bg-inkSky"&gt;&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;span class="font-semibold text-ink"&gt;Jurnal Kajian Sejarah &amp; Geopolitik Filipina (1991–2026)&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>Disusun untuk pembelajaran Sejarah Hubungan Internasional &amp; Studi Asia Tenggara.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/footer&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- ===================================================================== --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- LOGIKA JAVASCRIPT &amp; DATA KAJIAN <span class="Apple-converted-space">                                      </span>--&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- ===================================================================== --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;script&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// 1. DATA LINI MASA INTERAKTIF (1986, 1991, 1998, 2001, 2014, 2016, 2022–2026)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const timelineData = [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>year: "1986",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>era: "Akhir Otoritarianisme Perang Dingin",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title: "Revolusi People Power (EDSA I) &amp; Jatuhnya Ferdinand Marcos",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>summary: "Selama Perang Dingin, Amerika Serikat menopang rezim otoriter Ferdinand Marcos demi menjaga stabilitas pangkalan militer Subic Bay dan Clark. Krisis utang dan pembunuhan Benigno Aquino Jr. memicu revolusi damai rakyat pada Februari 1986 yang memulihkan demokrasi di bawah Presiden Corazon Aquino.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>impact: "Melahirkan Konstitusi 1987 yang membatasi kekuasaan presiden dan mewajibkan ratifikasi 2/3 Senat untuk setiap perjanjian pangkalan militer asing.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>tag: "Politik &amp; Demokrasi",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>badgeClass: "bg-pastelTerra text-inkTerra"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>year: "1991",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>era: "Titik Balik Pasca-Perang Dingin",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title: "Letusan Gunung Pinatubo &amp; Penolakan Perpanjangan Pangkalan AS",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>summary: "Pada Juni 1991, letusan dahsyat Gunung Pinatubo mengubur Pangkalan Udara Clark di bawah abu vulkanik. Tiga bulan kemudian (16 September 1991), seiring runtuhnya Uni Soviet, Senat Filipina melakukan pemungutan suara bersejarah (12 menolak vs 11 mendukung) untuk mengakhiri Perjanjian Pangkalan Militer AS (MBA).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>impact: "Pasukan AS angkat kaki dari Subic Bay pada November 1992. Filipina meraih kedaulatan teritorial penuh, namun kehilangan payung pertahanan eksternal dan bantuan ekonomi langsung AS.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>tag: "Geopolitik &amp; Kedaulatan",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>badgeClass: "bg-pastelSky text-inkSky"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>year: "1998",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>era: "Kembalinya Kerja Sama Keamanan Terbatas",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title: "Penandatanganan Visiting Forces Agreement (VFA)",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>summary: "Setelah pendudukan Tiongkok atas Mischief Reef (1995) menyingkap lemahnya pertahanan maritim Filipina pasca-1991, Manila dan Washington menandatangani VFA (1998, diratifikasi 1999). Perjanjian ini mengatur status hukum personel AS selama kunjungan latihan sementara tanpa membangun pangkalan permanen.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>impact: "Menghidupkan kembali latihan militer gabungan Balikatan dan membuka kembali jalur transfer peralatan pertahanan di era pasca-Perang Dingin.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>tag: "Pertahanan &amp; Diplomasi",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>badgeClass: "bg-pastelSky text-inkSky"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>year: "2001",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>era: "Operasi Kontra-Terorisme Global",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title: "Operasi Balikatan &amp; Aliansi 'War on Terror' di Mindanao",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>summary: "Pasca-serangan 11 September 2001, Presiden Gloria Macapagal Arroyo menjadikan Filipina sekutu utama non-NATO AS. Latihan Balikatan 02-1 mengerahkan penasihat militer AS ke Mindanao selatan untuk membantu AFP menumpas kelompok ekstremis Abu Sayyaf.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>impact: "Memulihkan aliran bantuan pelatihan kontra-insurgensi AS, meski di dalam negeri gerakan komunis CPP-NPA terus melemah karena kehilangan dukungan ideologis pasca-Uni Soviet.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>tag: "Keamanan &amp; Kontra-Terorisme",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>badgeClass: "bg-pastelLavender text-inkLavender"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>year: "2014",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>era: "Modernisasi Aliansi Bilateral",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title: "Penandatanganan Enhanced Defense Cooperation Agreement (EDCA)",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>summary: "Menyusul kebuntuan Scarborough Shoal (2012), Presiden Benigno Aquino III menandatangani EDCA pada April 2014. Kesepakatan eksekutif ini mengizinkan pasukan AS merotasi personel dan menyimpan logistik di pangkalan militer milik Filipina.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>impact: "Memperkuat daya tangkal (deterrence) dan respons bencana cepat tanpa melanggar larangan konstitusional atas pangkalan permanen asing.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>tag: "Pertahanan &amp; Strategi",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>badgeClass: "bg-pastelSky text-inkSky"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>year: "2016",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>era: "Kemenangan Hukum vs Ayunan Kebijakan Luar Negeri",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title: "Putusan Arbitrase Den Haag &amp; Poros Beijing Era Rodrigo Duterte",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>summary: "Pada 12 Juli 2016, Pengadilan Arbitrase Permanen (PCA) membatalkan klaim Nine-Dash Line Tiongkok di Laut Filipina Barat. Namun, Presiden baru Rodrigo Duterte memilih mengesampingkan putusan itu dan mendekat ke Tiongkok demi janji investasi infrastruktur.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>impact: "Realisasi investasi Tiongkok jauh di bawah janji awal, sementara tekanan maritim terus berlangsung, mendorong Duterte membatalkan pencabutan VFA pada 2021.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>tag: "Hukum Laut &amp; Diplomasi",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>badgeClass: "bg-pastelButter text-inkButter"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>year: "2022–2026",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>era: "Penyeimbangan Indo-Pasifik Modern",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title: "Ekspansi 9 Lokasi EDCA, RAA Jepang (2024) &amp; Doktrin Kepulauan",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>summary: "Di bawah Presiden Ferdinand Marcos Jr., Filipina memperluas lokasi EDCA menjadi 9 titik strategis (2023), menandatangani Reciprocal Access Agreement (RAA) dengan Jepang (2024), serta menerapkan doktrin pertahanan kepulauan penuh (CADC) bersama mitra minilateral AS–Jepang–Australia hingga 2026.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>impact: "Filipina bertransformasi dari sekadar 'mata rantai terlemah' menjadi simpul utama arsitektur keamanan maritim Indo-Pasifik modern.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>tag: "Geopolitik Kontemporer",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>badgeClass: "bg-pastelSage text-inkSage"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>];</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let currentTimelineIndex = 1;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function renderTimeline() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const btnContainer = document.getElementById('timeline-buttons');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const detailContainer = document.getElementById('timeline-detail');</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>btnContainer.innerHTML = timelineData.map((item, idx) =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const isActive = idx === currentTimelineIndex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>return `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;button onclick="selectTimeline(${idx})" class="shrink-0 px-4 py-2.5 rounded-xl text-sm font-bold transition-all border ${</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>isActive<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>? 'bg-pastelSky text-inkSky border-inkSky/30 shadow-xs'<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>: 'bg-cream text-mutedInk border-sandBorder hover:bg-alabaster hover:text-ink'</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>}"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>${item.year}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}).join('');</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const activeItem = timelineData[currentTimelineIndex];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>detailContainer.innerHTML = `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="lg:col-span-8 space-y-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="flex flex-wrap items-center gap-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;span class="px-3 py-1 rounded-full bg-alabaster text-ink text-xs font-bold border border-sandBorder"&gt;${activeItem.year}&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;span class="px-3 py-1 rounded-full ${activeItem.badgeClass} text-xs font-bold"&gt;${activeItem.tag}&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;span class="text-xs text-mutedInk font-medium"&gt;• ${activeItem.era}&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;h4 class="font-serif text-xl sm:text-2xl font-bold text-ink leading-snug"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>${activeItem.title}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;p class="text-mutedInk text-sm sm:text-base leading-relaxed"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>${activeItem.summary}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="lg:col-span-4 bg-pastelButter/55 rounded-2xl p-5 border border-inkButter/20 space-y-2.5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="flex items-center gap-2 text-inkButter font-bold text-sm"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;i data-lucide="bookmark-check" class="w-4 h-4"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Dampak Struktural&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;p class="text-xs sm:text-sm text-ink leading-relaxed"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>${activeItem.impact}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>lucide.createIcons();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function selectTimeline(index) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>currentTimelineIndex = index;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>renderTimeline();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function stepTimeline(direction) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>currentTimelineIndex = (currentTimelineIndex + direction + timelineData.length) % timelineData.length;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>renderTimeline();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// 2. DATA 4 STUDI KASUS EMPIRIS</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const caseStudies = [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>id: "subic-clark",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>category: "ekonomi",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>categoryLabel: "Ekonomi",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>badgeClass: "bg-pastelSage text-inkSage border-inkSage/20",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title: "Transformasi Subic Bay &amp; Clark — Dari Benteng Militer Perang Dingin menjadi Pusat Logistik, Penerbangan &amp;<span class="Apple-converted-space"> </span></span></p>
+</body>
+</html>
